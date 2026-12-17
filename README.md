@@ -1,12 +1,17 @@
 # Light-up Model Record Player
-💡🪩🎶🎧🎼 Model of a record player that works in tandem with your Spotify where the tonearm moves based on how far into a song you are 🎼🎧🎶🪩💡
+💡🪩🎶🎧🎼 Model of a record player that works in tandem with your Spotify where the tonearm moves based on how far into a song you are and creates ambient lighting that is color coded to album covers 🎼🎧🎶🪩💡
 
-INSERT IMAGEEEEEEEE
+INSERT GIFFFFFFFF
 
 #### ‼️Prerequisite: must have Spotify premium‼️
 
 ## Components
 * ESP32
+* 8 LED Neopixel strip
+* Soldering iron
+* TYPE OF CABLES
+* Tape
+* Acrylic paint
 * Arduino IDE
 * Arduino C++
 * Onshape
@@ -24,6 +29,7 @@ INSERT IMAGEEEEEEEE
 * Arduino_JSON
 * ESP32Servo
 * time
+* ADD NEW LIBRARIES
 
 ## Setup
 ### Fabrication
@@ -34,8 +40,11 @@ INSERT IMAGEEEEEEEE
 * Wire servo motor to ESP32 following _these_ connections:
   <img width="599" height="344" alt="Screenshot 2026-12-08 at 11 30 47 PM" src="https://github.com/user-attachments/assets/a924c753-2221-4988-b48e-a16b0566332e" />
 * Rest servo motor in its stand
-* Use blue tape to attach the ESP32 so that the screen fits in the window (it is helpful to tape one half of the ESP32 via the usb-c cable connector)
+* Put ESP32 in its stand
 * Attach the custom tonearm to the servo horn
+* Solder 3 wires to the Neopixel strip
+* ATTACH WIRES TO ESP32 HOW
+* Tape the Neopixel strip to the recess in the bottom of the enclosure
 ### Arduino setup
 * Go to Library Manager (Tools > Manage Library) then search for and install the above libraries
 * Open RecordPlayerCode/RecordPlayerCode.ino in Arduino
@@ -59,3 +68,4 @@ INSERT IMAGEEEEEEEE
 ## How to Use
 * Set it up on your desk and let it play while you listen to music!
 * To see the tonearm move more dramatically, skip to the ends and beginnings of songs to watch it change
+* Place the record player on a flat surface to experience the ambient glow
