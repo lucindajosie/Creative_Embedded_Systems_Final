@@ -50,7 +50,7 @@
 * Tape the Neopixel strip to the recess in the bottom of the enclosure
 ### Arduino setup
 * Go to Library Manager (Tools > Manage Library) then search for and install the above libraries
-* Open RecordPlayerCode/RecordPlayerCode.ino in Arduino
+* Open FinalProjectRecordPlayer/FinalProjectRecordPlayer.ino in Arduino
 ### Spotify API setup
 * Log into the Spotify developer application
 * Create a Spotify developer application
