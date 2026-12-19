@@ -1,7 +1,7 @@
 # Light-up Model Record Player
 💡🪩🎶🎧🎼 Model of a record player that works in tandem with your Spotify where the tonearm moves based on how far into a song you are and creates ambient lighting that is color coded to album covers 🎼🎧🎶🪩💡
 
-INSERT GIFFFFFFFF
+<img width="480" height="270" alt="RecordPlayer" src="https://github.com/user-attachments/assets/d8b31092-a798-4f36-91ba-817e5884a71e" />
 
 #### ‼️Prerequisite: must have Spotify premium‼️
 
