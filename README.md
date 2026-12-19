@@ -36,9 +36,7 @@ INSERT GIFFFFFFFF
 * Download the onshape parts as STL files
 * Use Cura to slice and 3d print (do two separate prints so that there is enough room for all parts
 * Paint pieces to fit your creative vision
-* Attach vinyl and vinyl label to the lid
-* Wire servo motor to ESP32 following _these_ connections:
-  <img width="599" height="344" alt="Screenshot 2026-12-08 at 11 30 47 PM" src="https://github.com/user-attachments/assets/a924c753-2221-4988-b48e-a16b0566332e" />
+* Attach vinyl to the lid
 * Rest servo motor in its stand
 * Put ESP32 in its stand
 * Attach the custom tonearm to the servo horn
