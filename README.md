@@ -41,7 +41,7 @@ INSERT GIFFFFFFFF
 * Put ESP32 in its stand
 * Attach the custom tonearm to the servo horn
 * Solder 3 wires to the Neopixel strip
-* Follow the fritzing diagram below to wire the ESP32, servo motor, and neopixel strip
+* Follow the fritzing diagram below to wire the ESP32, servo motor, and neopixel strip. The ESP32 and servo motor wires should stick out the hole in the back of the box
   <img width="803" height="341" alt="Screenshot 2026-12-18 at 8 21 54 PM" src="https://github.com/user-attachments/assets/b5ecda8a-1c83-4f8b-89cd-d3816a4ca1ab" />
 * Tape the Neopixel strip to the recess in the bottom of the enclosure
 ### Arduino setup
