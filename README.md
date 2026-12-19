@@ -8,8 +8,8 @@ INSERT GIFFFFFFFF
 ## Components
 * ESP32
 * 8 LED Neopixel strip
-* Soldering iron
-* TYPE OF CABLES
+* Soldering iron/solder
+* Resistor
 * Tape
 * Acrylic paint
 * Arduino IDE
@@ -20,6 +20,8 @@ INSERT GIFFFFFFFF
 * Servo motor
 * Jumper cables
 * Python
+* Breadboard
+* USB-C cable
   
 ## Libraries
 * TFT_eSPI library
@@ -29,7 +31,8 @@ INSERT GIFFFFFFFF
 * Arduino_JSON
 * ESP32Servo
 * time
-* ADD NEW LIBRARIES
+* Adafruit NeoPixel
+* TJpg_Decoder
 
 ## Setup
 ### Fabrication
@@ -37,6 +40,7 @@ INSERT GIFFFFFFFF
 * Use Cura to slice and 3d print (do two separate prints so that there is enough room for all parts
 * Paint pieces to fit your creative vision
 * Attach vinyl to the lid
+* Attach feet to bottom of enclosure
 * Rest servo motor in its stand
 * Put ESP32 in its stand
 * Attach the custom tonearm to the servo horn
